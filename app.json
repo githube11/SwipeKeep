@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Swipe Keep",
+    "slug": "swipe-keep",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.swipekeep.app"
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Swipe Keep needs access to your photos and videos so you can sort them.",
+          "savePhotosPermission": "Swipe Keep needs access to manage your photos and videos.",
+          "isAccessMediaLocationEnabled": true,
+          "granularPermissions": [
+            "photo",
+            "video"
+          ]
+        }
+      ],
+      "expo-video"
+    ],
+    "backgroundColor": "#0A0A10"
+  }
+}
