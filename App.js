@@ -5,7 +5,7 @@ import {
   View, Text, Image, Pressable, Animated, PanResponder, Dimensions,
   StyleSheet, FlatList, ActivityIndicator, Alert, StatusBar, BackHandler,
 } from 'react-native';
-import * as MediaLibrary from 'expo-media-library';
+import * as MediaLibrary from 'expo-media-library/legacy';
 import * as Haptics from 'expo-haptics';
 import { useVideoPlayer, VideoView } from 'expo-video';
 import AsyncStorage from '@react-native-async-storage/async-storage';
